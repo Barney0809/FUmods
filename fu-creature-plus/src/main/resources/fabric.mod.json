@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "fu_creature_plus",
+  "version": "1.0.0",
+  "name": "FU Creature Plus",
+  "description": "FU Creature Plus: creature AI behavior additions, the former Living World data pack, and player-wide weapon mastery. The elite system has been removed.",
+  "authors": [
+    "BarneyQ"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.barneyq.fu.creatureplus.FUCreaturePlus"
+    ],
+    "client": [
+      "com.barneyq.fu.creatureplus.FUCreaturePlusClient"
+    ]
+  },
+  "mixins": [
+    "fu_creature_plus.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

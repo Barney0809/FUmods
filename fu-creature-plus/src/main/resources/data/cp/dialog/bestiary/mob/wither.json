@@ -1,0 +1,142 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "凋灵",
+    "color": "red"
+  },
+  "external_title": {
+    "text": "凋灵",
+    "color": "red"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:wither_spawn_egg",
+        "count": 1
+      },
+      "show_decoration": false,
+      "show_tooltip": false,
+      "width": 40,
+      "height": 40
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Wither",
+        "color": "dark_gray",
+        "italic": true
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "行为：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "Boss · Boss",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "族群 / 维度：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "其他 / 主世界",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "生成 / 获取：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "玩家建造（灵魂沙 + 凋灵骷髅头）",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "26.4 状态：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "常规",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "威胁档：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "T4",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "图鉴：首次击杀后点亮；按 L 查看个人进度。",
+        "color": "dark_gray"
+      },
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "返回 T4 · 首领",
+        "color": "yellow"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/t4"
+      }
+    },
+    {
+      "label": {
+        "text": "主菜单",
+        "color": "yellow"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary"
+      }
+    }
+  ],
+  "columns": 2,
+  "exit_action": {
+    "label": {
+      "text": "关闭",
+      "color": "gray"
+    }
+  }
+}

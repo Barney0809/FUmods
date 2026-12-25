@@ -1,0 +1,29 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.19.7' apply false
+}
+
+subprojects {
+    apply plugin: 'net.fabricmc.fabric-loom'
+    apply plugin: 'maven-publish'
+
+    version = rootProject.mod_version
+    group = rootProject.maven_group
+
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        mavenCentral()
+    }
+
+    dependencies {
+        minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
+        implementation "net.fabricmc:fabric-loader:${rootProject.loader_version}"
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.release = 25
+    }
+
+    java {
+        withSourcesJar()
+    }
+}

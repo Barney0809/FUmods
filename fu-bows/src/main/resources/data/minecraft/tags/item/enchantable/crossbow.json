@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:crossbow",
+    "fu_bows:netherite_bow"
+  ]
+}

@@ -1,0 +1,8 @@
+base {
+    archivesName = 'fu_creature_plus'
+}
+
+dependencies {
+    // Runtime and compile dependency; Fabric API is not bundled into this mod.
+    implementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
+}

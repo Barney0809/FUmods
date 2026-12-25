@@ -1,0 +1,148 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "T3 · 强敌",
+    "color": "gold"
+  },
+  "external_title": {
+    "text": "T3 · 强敌",
+    "color": "gold"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      },
+      "show_decoration": false,
+      "show_tooltip": false,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "共 4 种 · 点击生物查看详情。",
+        "color": "gray"
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "个人发现进度按 L 在成就页查看。",
+        "color": "dark_gray"
+      },
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "返回主菜单",
+        "color": "yellow"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary"
+      }
+    },
+    {
+      "label": {
+        "text": "远古守卫者",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Elder Guardian",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 水生 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/elder_guardian"
+      }
+    },
+    {
+      "label": {
+        "text": "唤魔者",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Evoker",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 灾厄 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/evoker"
+      }
+    },
+    {
+      "label": {
+        "text": "猪灵蛮兵",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Piglin Brute",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 下界 · 下界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/piglin_brute"
+      }
+    },
+    {
+      "label": {
+        "text": "劫掠兽",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Ravager",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 灾厄 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/ravager"
+      }
+    }
+  ],
+  "columns": 2,
+  "exit_action": {
+    "label": {
+      "text": "关闭",
+      "color": "gray"
+    }
+  }
+}

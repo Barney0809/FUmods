@@ -1,0 +1,632 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "T2 · 进阶",
+    "color": "aqua"
+  },
+  "external_title": {
+    "text": "T2 · 进阶",
+    "color": "aqua"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      },
+      "show_decoration": false,
+      "show_tooltip": false,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "共 26 种 · 点击生物查看详情。",
+        "color": "gray"
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "个人发现进度按 L 在成就页查看。",
+        "color": "dark_gray"
+      },
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "返回主菜单",
+        "color": "yellow"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary"
+      }
+    },
+    {
+      "label": {
+        "text": "溺尸",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Drowned",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 亡灵·水生 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/drowned"
+      }
+    },
+    {
+      "label": {
+        "text": "末影人",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Enderman",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 末地·其他 · 多维度",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/enderman"
+      }
+    },
+    {
+      "label": {
+        "text": "铁傀儡",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Iron Golem",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 傀儡 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/iron_golem"
+      }
+    },
+    {
+      "label": {
+        "text": "猪灵",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Piglin",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 下界 · 下界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/piglin"
+      }
+    },
+    {
+      "label": {
+        "text": "北极熊",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Polar Bear",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 动物 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/polar_bear"
+      }
+    },
+    {
+      "label": {
+        "text": "僵尸鹦鹉螺",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Zombie Nautilus",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 亡灵·水生 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/zombie_nautilus"
+      }
+    },
+    {
+      "label": {
+        "text": "僵尸猪灵",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Zombified Piglin",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 亡灵·下界 · 下界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/zombified_piglin"
+      }
+    },
+    {
+      "label": {
+        "text": "烈焰人",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Blaze",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 下界 · 下界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/blaze"
+      }
+    },
+    {
+      "label": {
+        "text": "沼骸",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Bogged",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/bogged"
+      }
+    },
+    {
+      "label": {
+        "text": "旋风人",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Breeze",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 其他 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/breeze"
+      }
+    },
+    {
+      "label": {
+        "text": "嘎枝",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Creaking",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 其他 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/creaking"
+      }
+    },
+    {
+      "label": {
+        "text": "冻尸",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Frostbite",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/frostbite"
+      }
+    },
+    {
+      "label": {
+        "text": "恶魂",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Ghast",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 下界 · 下界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/ghast"
+      }
+    },
+    {
+      "label": {
+        "text": "守卫者",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Guardian",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 水生 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/guardian"
+      }
+    },
+    {
+      "label": {
+        "text": "疣猪兽",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Hoglin",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 下界·动物 · 下界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/hoglin"
+      }
+    },
+    {
+      "label": {
+        "text": "尸壳",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Husk",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/husk"
+      }
+    },
+    {
+      "label": {
+        "text": "岩浆怪",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Magma Cube",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 下界 · 下界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/magma_cube"
+      }
+    },
+    {
+      "label": {
+        "text": "焦骸",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Parched",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/parched"
+      }
+    },
+    {
+      "label": {
+        "text": "掠夺者",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Pillager",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 灾厄 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/pillager"
+      }
+    },
+    {
+      "label": {
+        "text": "潜影贝",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Shulker",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 末地 · 末地",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/shulker"
+      }
+    },
+    {
+      "label": {
+        "text": "流浪者",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Stray",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/stray"
+      }
+    },
+    {
+      "label": {
+        "text": "恼鬼",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Vex",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 灾厄 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/vex"
+      }
+    },
+    {
+      "label": {
+        "text": "卫道士",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Vindicator",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 灾厄 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/vindicator"
+      }
+    },
+    {
+      "label": {
+        "text": "女巫",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Witch",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 灾厄 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/witch"
+      }
+    },
+    {
+      "label": {
+        "text": "凋灵骷髅",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Wither Skeleton",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵·下界 · 下界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/wither_skeleton"
+      }
+    },
+    {
+      "label": {
+        "text": "僵尸疣猪兽",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Zoglin",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵·下界 · 下界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/zoglin"
+      }
+    }
+  ],
+  "columns": 2,
+  "exit_action": {
+    "label": {
+      "text": "关闭",
+      "color": "gray"
+    }
+  }
+}

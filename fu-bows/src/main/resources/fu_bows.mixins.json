@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.barneyq.fu.bows.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AbstractSkeletonBowMixin",
+    "LivingEntityBowMixin",
+    "ProjectileUtilBowMixin",
+    "SkeletonEquipmentMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

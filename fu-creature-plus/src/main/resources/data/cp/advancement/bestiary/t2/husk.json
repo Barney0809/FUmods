@@ -1,0 +1,39 @@
+{
+  "parent": "cp:bestiary/t2",
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:husk"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "kill"
+    ]
+  ],
+  "display": {
+    "title": {
+      "translate": "entity.minecraft.husk"
+    },
+    "description": {
+      "text": "首次击杀"
+    },
+    "icon": {
+      "id": "minecraft:husk_spawn_egg"
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "frame": "task"
+  },
+  "rewards": {
+    "function": "cp:m10/reward_t2"
+  }
+}

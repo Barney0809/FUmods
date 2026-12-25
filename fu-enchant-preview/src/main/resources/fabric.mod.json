@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fu_enchant_preview",
+  "version": "1.0.0",
+  "name": "FU Enchant Preview",
+  "description": "Client-side enchanting table tooltip preview that lists every enchantment the selected option will actually apply.",
+  "authors": [
+    "BarneyQ"
+  ],
+  "license": "MIT",
+  "mixins": [
+    "fu_enchant_preview.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.4",
+    "java": ">=25"
+  }
+}

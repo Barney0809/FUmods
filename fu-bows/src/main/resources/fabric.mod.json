@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "fu_bows",
+  "version": "1.0.0",
+  "name": "FU Bows",
+  "description": "Standalone material bows: copper, iron, golden, diamond and netherite bows with higher arrow damage and durability. The netherite bow also accepts crossbow enchantments. Optional compatibility with FU Creature Plus.",
+  "authors": [
+    "BarneyQ"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.barneyq.fu.bows.FUBows"
+    ]
+  },
+  "mixins": [
+    "fu_bows.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.4",
+    "java": ">=25"
+  }
+}

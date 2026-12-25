@@ -1,0 +1,1 @@
+tellraw @s [{"text":"总击杀: ","color":"gray"},{"score":{"name":"@s","objective":"cp.total"}},{"text":"  图鉴: ","color":"gray"},{"score":{"name":"@s","objective":"cp.discovered"}},{"text":"/44","color":"gray"}]

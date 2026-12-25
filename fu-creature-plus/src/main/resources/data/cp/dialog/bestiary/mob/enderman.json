@@ -1,0 +1,142 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "末影人",
+    "color": "aqua"
+  },
+  "external_title": {
+    "text": "末影人",
+    "color": "aqua"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:enderman_spawn_egg",
+        "count": 1
+      },
+      "show_decoration": false,
+      "show_tooltip": false,
+      "width": 40,
+      "height": 40
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Enderman",
+        "color": "dark_gray",
+        "italic": true
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "行为：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "中立生物 · 受激敌对",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "族群 / 维度：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "末地·其他 / 多维度",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "生成 / 获取：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "主世界 / 下界 / 末地",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "26.4 状态：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "常规",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "威胁档：",
+        "color": "gray",
+        "extra": [
+          {
+            "text": "T2",
+            "color": "white"
+          }
+        ]
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "图鉴：首次击杀后点亮；按 L 查看个人进度。",
+        "color": "dark_gray"
+      },
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "返回 T2 · 进阶",
+        "color": "yellow"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/t2"
+      }
+    },
+    {
+      "label": {
+        "text": "主菜单",
+        "color": "yellow"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary"
+      }
+    }
+  ],
+  "columns": 2,
+  "exit_action": {
+    "label": {
+      "text": "关闭",
+      "color": "gray"
+    }
+  }
+}

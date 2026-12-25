@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "fu_bows:copper_bow",
+    "fu_bows:iron_bow",
+    "fu_bows:golden_bow",
+    "fu_bows:diamond_bow",
+    "fu_bows:netherite_bow"
+  ]
+}

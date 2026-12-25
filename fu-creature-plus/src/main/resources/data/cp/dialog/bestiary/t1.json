@@ -1,0 +1,302 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "T1 · 基础",
+    "color": "white"
+  },
+  "external_title": {
+    "text": "T1 · 基础",
+    "color": "white"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:stone_sword",
+        "count": 1
+      },
+      "show_decoration": false,
+      "show_tooltip": false,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "共 11 种 · 点击生物查看详情。",
+        "color": "gray"
+      },
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "个人发现进度按 L 在成就页查看。",
+        "color": "dark_gray"
+      },
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "返回主菜单",
+        "color": "yellow"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary"
+      }
+    },
+    {
+      "label": {
+        "text": "洞穴蜘蛛",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Cave Spider",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 节肢 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/cave_spider"
+      }
+    },
+    {
+      "label": {
+        "text": "蜘蛛",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Spider",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 节肢 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/spider"
+      }
+    },
+    {
+      "label": {
+        "text": "行商羊驼",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Trader Llama",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "中立生物 · 动物 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/trader_llama"
+      }
+    },
+    {
+      "label": {
+        "text": "苦力怕",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Creeper",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 其他 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/creeper"
+      }
+    },
+    {
+      "label": {
+        "text": "末影螨",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Endermite",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 节肢 · 多维度",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/endermite"
+      }
+    },
+    {
+      "label": {
+        "text": "幻翼",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Phantom",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/phantom"
+      }
+    },
+    {
+      "label": {
+        "text": "蠹虫",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Silverfish",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 节肢 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/silverfish"
+      }
+    },
+    {
+      "label": {
+        "text": "骷髅",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Skeleton",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/skeleton"
+      }
+    },
+    {
+      "label": {
+        "text": "史莱姆",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Slime",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 其他 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/slime"
+      }
+    },
+    {
+      "label": {
+        "text": "僵尸",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Zombie",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/zombie"
+      }
+    },
+    {
+      "label": {
+        "text": "僵尸村民",
+        "color": "white",
+        "extra": [
+          {
+            "text": "  Zombie Villager",
+            "color": "dark_gray",
+            "italic": true
+          }
+        ]
+      },
+      "tooltip": {
+        "text": "敌对生物 · 亡灵 · 主世界",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "cp:bestiary/mob/zombie_villager"
+      }
+    }
+  ],
+  "columns": 2,
+  "exit_action": {
+    "label": {
+      "text": "关闭",
+      "color": "gray"
+    }
+  }
+}

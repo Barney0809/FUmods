@@ -1,0 +1,24 @@
+{
+  "values": [
+    "minecraft:bee",
+    "minecraft:cave_spider",
+    "minecraft:dolphin",
+    "minecraft:fox",
+    "minecraft:goat",
+    "minecraft:llama",
+    "minecraft:nautilus",
+    "minecraft:panda",
+    "minecraft:pufferfish",
+    "minecraft:spider",
+    "minecraft:trader_llama",
+    "minecraft:wolf",
+    "minecraft:creeper",
+    "minecraft:endermite",
+    "minecraft:phantom",
+    "minecraft:silverfish",
+    "minecraft:skeleton",
+    "minecraft:slime",
+    "minecraft:zombie",
+    "minecraft:zombie_villager"
+  ]
+}
